@@ -65,7 +65,7 @@ Laura Haas, Sharad Mehrotra (Chair), C. Mohan, M. Tamer Özsu, Raghu Ramakrishna
 
 ### Jim Gray Doctoral Dissertation Award Committee
 
-Fatma Özcan (Co-chair), Georgia Koutrika (Co-chair), Sourav S Bhowmick, Daniel Kang, Peng Li, Steven Whang, Paolo Papotti, Nesime Tatbul, and Kostas Stefanidis
+Fatma Özcan (Co-chair), Paolo Papotti (Co-chair). The rest of the committee will be announced soon.
 
 ### SIGMOD Research Highlight Award Committee
 
