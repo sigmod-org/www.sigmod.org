@@ -1,12 +1,5 @@
 {
-  "_readme": "Distinguished AEs/PCs, newest year first. Add a new year at the top of 'years'. 'aliases' maps a spelling variant to the name used for counting the 'Most often recognized' list.",
-  "aliases": {
-    "Ken Ross": "Kenneth Ross",
-    "Ken Salem": "Kenneth Salem",
-    "Oliver A. Kennedy": "Oliver Kennedy",
-    "Sourav S Bhowmick": "Sourav Bhowmick",
-    "Gabriela Jacques da Silva": "Gabriela Jacques-Silva"
-  },
+  "_readme": "Distinguished AEs/PCs, newest year first. Add a new year at the top of 'years'.",
   "years": [
     {
       "year": 2026,

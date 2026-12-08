@@ -190,10 +190,3 @@
 .prose .kn-title { display: block; font-size: 15px; margin-top: 1px; }
 .prose .kn-item + .kn-item { margin-top: 10px; }
 
-/* Distinguished AEs/PCs: most often recognized */
-.prose .toprec { background: var(--accent-soft); border-radius: 12px; padding: 16px 20px 14px; margin: 4px 0 26px; }
-.prose .toprec ol { list-style: none; padding: 0; margin: 0; columns: 2 260px; column-gap: 32px; }
-.prose .toprec li { break-inside: avoid; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 5px 0; margin: 0; }
-.prose .tr-n { font: 600 20px/1 var(--serif); color: var(--accent); text-align: right; }
-.prose .tr-who b { display: block; font-weight: 600; color: var(--ink); font-size: 15px; }
-.prose .tr-who span { display: block; font-size: 12.5px; color: var(--muted); }
