@@ -8,7 +8,8 @@ eleventyExcludeFromCollections: true
 <p>Try the <a href="/">home page</a>, the <a href="/news/">news</a>, or the menus above.</p>
 {#- Old addresses of the past conference copies (/publications/pastconf/sigmodYYYY/…)
     now live on mirror.sigmod.org: send the reader to the same file there, or to the copy's start page.
-    DiSC, Anthology, DBLP DVD and Distinguished Profiles pages (/publications/discs|anthology|dblp|interview|interviews/…) go to the same path on the SIGMOD Archive. -#}
+    DiSC, Anthology, DBLP DVD and Distinguished Profiles pages (/publications/discs|anthology|dblp|interview|interviews/…) go to the same path on the SIGMOD Archive.
+    Single moved files are listed, with a note on each, in src/_data/forwards.json. -#}
 <p id="archive-note" hidden>This page is now in the <a id="archive-link" href="https://archive.sigmod.org/">SIGMOD Archive</a>.</p>
 <p id="mirror-note" hidden>This is an archived conference website. It is now at <a id="mirror-link" href="https://mirror.sigmod.org/">mirror.sigmod.org</a>.</p>
 <script>
@@ -18,6 +19,15 @@ eleventyExcludeFromCollections: true
     (c.links || []).forEach(function (l) { if (l.label === "Local Mirror") starts["sigmod" + c.year] = l.url; });
   });
   var p = location.pathname, m, folder, rest;
+  // single files that moved, listed with a note in src/_data/forwards.json
+  var moved = {};
+  {{ forwards.forwards | dump | safe }}.forEach(function (f) { moved[f.from.toLowerCase()] = f.to; });
+  if (moved[p.toLowerCase()]) {
+    document.getElementById("archive-link").href = moved[p.toLowerCase()];
+    document.getElementById("archive-note").hidden = false;
+    location.replace(moved[p.toLowerCase()]);
+    return;
+  }
   // DiSC, the Anthology, the DBLP DVD pages and Distinguished Profiles moved to the SIGMOD Archive, at the same paths
   if (/^\/publications\/(discs|anthology|dblp|interviews?)(\/|$)/i.test(p)) {
     var arch = "https://archive.sigmod.org" + p + location.hash;

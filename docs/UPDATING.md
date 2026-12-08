@@ -56,7 +56,9 @@ Both are historical and normally need no updates.
 
 - **Never change an existing `permalink`.** Old URLs must keep working. To
   retire a page, add `redirect_to: "/new/url/"` to its front matter instead of
-  deleting it.
+  deleting it. A single file that moved off the site (e.g. a PDF now in the
+  SIGMOD Archive) gets an entry, with a note, in `src/_data/forwards.json`; the
+  404 page forwards readers from the old address.
 - On any page you edit by hand, add `edited: true` and set
   `updated: "YYYY-MM-DD"` (shown as "Last updated").
 - Images and PDFs go in `src/static/assets/uploads/<year>/` and are linked as

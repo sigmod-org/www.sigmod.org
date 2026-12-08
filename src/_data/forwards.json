@@ -1,0 +1,11 @@
+{
+  "_readme": "Single old addresses on www.sigmod.org that now live elsewhere. GitHub Pages cannot send real redirects, so the 404 page (src/404.njk) looks the requested path up here and forwards the browser to \"to\". Add an entry when a file moves; edit \"to\" if it moves again. Paths are matched exactly, without the query string or #hash.",
+  "forwards": [
+    {
+      "from": "/publications/sigmodRecord/1509/pdfs/08_profiles_Cattell.pdf",
+      "to": "https://archive.sigmod.org/publications/interviews/pdf/08_profiles_Cattell.pdf",
+      "note": "Rick Cattell interview transcript (SIGMOD Record, September 2015), linked from older pages under the www.sigmod.org address; the copy is kept with the Distinguished Profiles transcripts in the SIGMOD Archive.",
+      "added": "2026-12-08"
+    }
+  ]
+}
