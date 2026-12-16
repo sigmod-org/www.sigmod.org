@@ -6,7 +6,7 @@ section: "sigmod"
 area: "about"
 wp_id: 1324
 wp_type: "page"
-updated: "2026-11-12"
+updated: "2026-12-16"
 ---
 
 SIGMOD was founded in 1976, evolving out of SIGFIDET. In January, 1969, FIDET was started by Diane and John Smith, James Rothnie, and others as a S.I.C. (Special Interest Committee on File Description and Translation). In September 1970 it became a SIG. The [SIGMOD Anthology](https://archive.sigmod.org/publications/anthology/ "Anthology") contains the SIGFIDET workshops of 1970, 1971, 1972, and 1974 and FDT volumes: [Vol. 1 (1969)](https://dblp.org/db/journals/sigmod/sigmod1.html), [Vol. 3 (1971)](https://dblp.org/db/journals/sigmod/sigmod3.html), [Vol. 4 (1972)](https://dblp.org/db/journals/sigmod/sigmod4.html), [Vol. 5 (1973)](https://dblp.org/db/journals/sigmod/sigmod5.html), [Vol. 6 (1974)](https://dblp.org/db/journals/sigmod/sigmod6.html), [Vol. 7 (1975)](https://dblp.org/db/journals/sigmod/sigmod7.html), and [Vol. 8 (1976)](https://dblp.org/db/journals/sigmod/sigmod8.html). (If anyone has a copy of volume 2, 1970, please let us know!) The original mission was “Taxonomics of data and Store structures; Data Independence; Data Description Languages; description for large databases and networks; and Description for efficiency of storage use.”
@@ -23,7 +23,7 @@ The [SIGMOD Conference](/conferences/ "About SIGMOD") started in [1975](/confere
     3.  [1998 Jim Gray](http://amturing.acm.org/award_winners/gray_3649936.cfm)  ([ACM Author Profile](http://portal.acm.org/author_page.cfm?id=81100403088))
     4.  [2015 Michael Stonebraker](http://amturing.acm.org/award_winners/stonebraker_1172121.cfm) ([ACM Author Profile](http://dl.acm.org/author_page.cfm?id=81337493529))
 
--   [Distinguished Profiles](https://archive.sigmod.org/publications/interview/ "Interview Page")
+-   [Distinguished Profiles in Databases](https://archive.sigmod.org/publications/interview/): interviews with leading database researchers by Marianne Winslett and H. V. Jagadish
 -   [PC Chairs of previous SIGMOD Conferences](/sigmod-history/program-chair/)
 -   [PC Chairs of previous PODS Conferences](/pods-home/pods-organization/ "PODS Organization")
 -   [Previous SIGMOD/PODS Conferences](/conferences/ "Conferences")
