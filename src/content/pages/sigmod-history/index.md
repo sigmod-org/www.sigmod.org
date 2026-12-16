@@ -9,23 +9,50 @@ wp_type: "page"
 updated: "2026-12-16"
 ---
 
-SIGMOD was founded in 1976, evolving out of SIGFIDET. In January, 1969, FIDET was started by Diane and John Smith, James Rothnie, and others as a S.I.C. (Special Interest Committee on File Description and Translation). In September 1970 it became a SIG. The [SIGMOD Anthology](https://archive.sigmod.org/publications/anthology/ "Anthology") contains the SIGFIDET workshops of 1970, 1971, 1972, and 1974 and FDT volumes: [Vol. 1 (1969)](https://dblp.org/db/journals/sigmod/sigmod1.html), [Vol. 3 (1971)](https://dblp.org/db/journals/sigmod/sigmod3.html), [Vol. 4 (1972)](https://dblp.org/db/journals/sigmod/sigmod4.html), [Vol. 5 (1973)](https://dblp.org/db/journals/sigmod/sigmod5.html), [Vol. 6 (1974)](https://dblp.org/db/journals/sigmod/sigmod6.html), [Vol. 7 (1975)](https://dblp.org/db/journals/sigmod/sigmod7.html), and [Vol. 8 (1976)](https://dblp.org/db/journals/sigmod/sigmod8.html). (If anyone has a copy of volume 2, 1970, please let us know!) The original mission was “Taxonomics of data and Store structures; Data Independence; Data Description Languages; description for large databases and networks; and Description for efficiency of storage use.”
+<p class="lead">SIGMOD grew out of SIGFIDET, ACM’s group on file description and translation, and became the Special Interest Group on Management of Data in 1976.</p>
 
-In 1974 the SIG decided to rename itself SIGMOD (Special Interest Group on Management of Data) and the Chair of SIGFIDET, Bernard Plagman, became the Chair of SIGMOD. The newsletter was renamed SIGMOD Record and its first volume was numbered volume 9, appearing in [1977](http://dl.acm.org/citation.cfm?id=J689 "9 (1977)").
+## Timeline
 
-The [SIGMOD Conference](/conferences/ "About SIGMOD") started in [1975](/conferences/sigmod-1975/ "1974") in San Jose; Frank King was the first [program chair](https://dblp.org/db/conf/sigmod/PC.html "Program Chair"). The [PODS Conference](/pods-home/ "The PODS Pages") started in 1982 in Los Angeles; Alfred V. Aho was the first [PODS program chair](/pods-home/pods-organization/ "PODS Organization").  The two conferences became co-convened in 1991 in Denver, in a successful attempt to encourage interactions between the theory and systems cadres within the overall database community.
+<ol class="tl">
+<li><span class="tl-y">1969</span><div>In January, Diane and John Smith, James Rothnie and others start FIDET as an ACM Special Interest Committee on File Description and Translation.</div></li>
+<li><span class="tl-y">1970</span><div>In September FIDET becomes a SIG, SIGFIDET. Its workshops of 1970, 1971, 1972 and 1974 are in the <a href="https://archive.sigmod.org/publications/anthology/">SIGMOD Anthology</a>.</div></li>
+<li><span class="tl-y">1974</span><div>The SIG decides to rename itself SIGMOD. Bernard Plagman, Chair of SIGFIDET, becomes the first Chair of SIGMOD.</div></li>
+<li><span class="tl-y">1975</span><div>The first <a href="/conferences/sigmod-1975/">SIGMOD Conference</a> is held in San Jose; Frank King is the first <a href="/sigmod-history/program-chair/">program chair</a>.</div></li>
+<li><span class="tl-y">1976</span><div>SIGMOD is founded.</div></li>
+<li><span class="tl-y">1977</span><div>The newsletter is renamed <a href="http://dl.acm.org/citation.cfm?id=J689"><em>SIGMOD Record</em></a>; its first volume is numbered 9.</div></li>
+<li><span class="tl-y">1982</span><div>The first <a href="/pods-home/">PODS Conference</a> is held in Los Angeles; Alfred V. Aho is the first <a href="/pods-home/pods-organization/">PODS program chair</a>.</div></li>
+<li><span class="tl-y">1991</span><div>SIGMOD and PODS are co-convened for the first time, in Denver, to encourage interaction between the theory and systems sides of the database community.</div></li>
+</ol>
 
--   [History of SIGMOD’s Mission](/sigmod-history/sigmods-mission/ "History of SIGMOD's Mission")
--   [ACM Oral History: Interview with Charles W. Bachman](http://portal.acm.org/citation.cfm?id=1141880.1141882)
--   The four Turing awardees who contributed to database research
-    1.  [1973 Charles W. Bachman](http://amturing.acm.org/award_winners/bachman_9385610.cfm)  ([ACM Author Profile](http://portal.acm.org/author_page.cfm?id=81100243333))
-    2.  [1981 Edgar F. Codd](http://amturing.acm.org/award_winners/codd_1000892.cfm)  ([ACM Author Profile](http://portal.acm.org/author_page.cfm?id=81100425534))
-    3.  [1998 Jim Gray](http://amturing.acm.org/award_winners/gray_3649936.cfm)  ([ACM Author Profile](http://portal.acm.org/author_page.cfm?id=81100403088))
-    4.  [2015 Michael Stonebraker](http://amturing.acm.org/award_winners/stonebraker_1172121.cfm) ([ACM Author Profile](http://dl.acm.org/author_page.cfm?id=81337493529))
+## The original mission
 
--   [Distinguished Profiles in Databases](https://archive.sigmod.org/publications/interview/): interviews with leading database researchers by Marianne Winslett and H. V. Jagadish
--   [PC Chairs of previous SIGMOD Conferences](/sigmod-history/program-chair/)
--   [PC Chairs of previous PODS Conferences](/pods-home/pods-organization/ "PODS Organization")
--   [Previous SIGMOD/PODS Conferences](/conferences/ "Conferences")
--   [Snapshots of a SIGMOD/PODS Confenerce (2006)](http://www.flickr.com/photos/sigmod/)
--   [SIGMOD Online](/sigmod-history/sigmod-online/ "Acknowledgement")
+<blockquote class="quote"><p>“Taxonomics of data and Store structures; Data Independence; Data Description Languages; description for large databases and networks; and Description for efficiency of storage use.”</p></blockquote>
+
+How it has changed since: [History of SIGMOD’s Mission](/sigmod-history/sigmods-mission/).
+
+The early FDT newsletters are in dblp. If anyone has a copy of volume 2 (1970), please let us know!
+
+<p class="chips"><a href="https://dblp.org/db/journals/sigmod/sigmod1.html">Vol. 1 (1969)</a><a href="https://dblp.org/db/journals/sigmod/sigmod3.html">Vol. 3 (1971)</a><a href="https://dblp.org/db/journals/sigmod/sigmod4.html">Vol. 4 (1972)</a><a href="https://dblp.org/db/journals/sigmod/sigmod5.html">Vol. 5 (1973)</a><a href="https://dblp.org/db/journals/sigmod/sigmod6.html">Vol. 6 (1974)</a><a href="https://dblp.org/db/journals/sigmod/sigmod7.html">Vol. 7 (1975)</a><a href="https://dblp.org/db/journals/sigmod/sigmod8.html">Vol. 8 (1976)</a></p>
+
+## Turing Award winners for database research
+
+<ul class="turing">
+<li><span class="tl-y">1973</span><a href="https://amturing.acm.org/award_winners/bachman_9385610.cfm"><strong>Charles W. Bachman</strong></a><div><a class="sub" href="https://dl.acm.org/profile/81100243333">ACM profile</a> · <a class="sub" href="http://portal.acm.org/citation.cfm?id=1141880.1141882">Oral history</a></div></li>
+<li><span class="tl-y">1981</span><a href="https://amturing.acm.org/award_winners/codd_1000892.cfm"><strong>Edgar F. Codd</strong></a><div><a class="sub" href="https://dl.acm.org/profile/81100425534">ACM profile</a></div></li>
+<li><span class="tl-y">1998</span><a href="https://amturing.acm.org/award_winners/gray_3649936.cfm"><strong>Jim Gray</strong></a><div><a class="sub" href="https://dl.acm.org/profile/81100403088">ACM profile</a></div></li>
+<li><span class="tl-y">2014</span><a href="https://amturing.acm.org/award_winners/stonebraker_1172121.cfm"><strong>Michael Stonebraker</strong></a><div><a class="sub" href="https://dl.acm.org/profile/81337493529">ACM profile</a></div></li>
+</ul>
+
+## More history
+
+<div class="cards">
+<a class="card" href="https://archive.sigmod.org/publications/interview/"><strong>Distinguished Profiles ↗</strong><span>Video interviews with leading database researchers, by Marianne Winslett and H. V. Jagadish.</span></a>
+<a class="card" href="/sigmod-history/officers/"><strong>SIGMOD Executive Committee</strong><span>Every chair, officer and committee member since 1975.</span></a>
+<a class="card" href="/sigmod-history/program-chair/"><strong>SIGMOD program chairs</strong><span>Program committee chairs of every SIGMOD Conference.</span></a>
+<a class="card card-pods" href="/pods-home/pods-organization/"><strong>PODS program chairs</strong><span>Program chairs and organization of every PODS.</span></a>
+<a class="card" href="/conferences/"><strong>Past conferences</strong><span>All SIGMOD/PODS conferences since 1975, with their websites.</span></a>
+<a class="card" href="/archive/"><strong>Archive</strong><span>DiSC, the Anthology, the Digital Review and other past publications.</span></a>
+<a class="card" href="/sigmod-history/sigmod-logo-history/"><strong>Logo history</strong><span>How the SIGMOD logo has changed over the years.</span></a>
+<a class="card" href="/sigmod-history/sigmod-online/"><strong>SIGMOD Online</strong><span>The people who built and ran the SIGMOD website.</span></a>
+<a class="card" href="http://www.flickr.com/photos/sigmod/"><strong>Photos, 2006 ↗</strong><span>Snapshots of a SIGMOD/PODS conference on Flickr.</span></a>
+</div>
