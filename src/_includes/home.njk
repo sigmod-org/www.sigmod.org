@@ -31,6 +31,11 @@ layout: base.njk
     <p class="more"><a href="/news/">All news →</a></p>
   </div>
   <aside>
+    {%- if blogPosts.length %}
+    <h2 class="h-section">From the SIGMOD Blog</h2>
+    <ul class="links blog-list">{% for p in blogPosts %}<li><a href="{{ p.url }}"><span class="blog-t">{{ p.title }}</span><span class="blog-m">{% if p.authors %}{{ p.authors }} · {% endif %}<time datetime="{{ p.date | date('iso') }}">{{ p.date | date('short') }}</time></span></a></li>{% endfor %}</ul>
+    <p class="more blog-more"><a href="https://blog.sigmod.org/">All posts ↗</a></p>
+    {%- endif %}
     <h2 class="h-section">Resources</h2>
     <ul class="links">{% for l in nav.quicklinks %}<li><a href="{{ l.url }}">{{ l.label }}{% if l.external %} <span class="ext">↗</span>{% endif %}</a></li>{% endfor %}</ul>
     <h2 class="h-section">Recent conferences</h2>

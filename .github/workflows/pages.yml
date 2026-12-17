@@ -6,6 +6,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Rebuild twice a month so the home page picks up new SIGMOD Blog posts (src/_data/blogPosts.js)
+  # even when nothing is pushed here. GitHub may start scheduled runs some minutes late.
+  schedule:
+    - cron: "23 6 1,15 * *"   # 06:23 UTC on the 1st and 15th of each month
 
 permissions:
   contents: read
