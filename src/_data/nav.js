@@ -128,6 +128,7 @@ const history = {
     { label: "Logo history", url: "/sigmod-history/sigmod-logo-history/" },
     { label: "SIGMOD Executive Committee", url: "/sigmod-history/officers/" },
     { label: "Conference program chairs", url: "/sigmod-history/program-chair/" },
+    { label: "Keynote speakers", url: "/sigmod-history/keynote-speakers/" },
     { label: "SIGMOD Online", url: "/sigmod-history/sigmod-online/" },
     ext("Distinguished Profiles", "https://archive.sigmod.org/publications/interview/"),
     { label: "Archive", url: "/archive/" },

@@ -1,0 +1,740 @@
+[
+ {
+  "year": 2026,
+  "place": "Bengaluru, India",
+  "talks": [
+   {
+    "speaker": "Prabhakar Raghavan",
+    "affiliation": "Google",
+    "title": "Can AI assist in Mathematics and Computer Science research?",
+    "video": "https://www.youtube.com/watch?v=49shgbFP4-g"
+   },
+   {
+    "speaker": "Tova Milo",
+    "affiliation": "Tel Aviv University",
+    "title": "Teaching a New Dog Old Tricks: Reusing Data Management Principles in the Age of LLMs",
+    "video": "https://www.youtube.com/watch?v=Q-iA8W0-fzw"
+   },
+   {
+    "speaker": "Gustavo Alonso",
+    "affiliation": "ETH Zurich",
+    "title": "A New Golden Era for Data Management",
+    "video": "https://www.youtube.com/watch?v=HDjZcIpqeKI"
+   }
+  ]
+ },
+ {
+  "year": 2025,
+  "place": "Berlin, Germany",
+  "talks": [
+   {
+    "speaker": "Christos H. Papadimitriou",
+    "affiliation": "Columbia University",
+    "title": "How to Build a Brain?",
+    "doi": "10.1145/3722212.3724423"
+   },
+   {
+    "speaker": "Margo Seltzer",
+    "affiliation": "University of British Columbia",
+    "title": "The Case for Collaboration (Everything a Database Person really needs to know about Machine Learning)",
+    "doi": "10.1145/3722212.3724424"
+   },
+   {
+    "speaker": "Philip A. Bernstein",
+    "affiliation": "Microsoft Research",
+    "title": "Fifty Years of Transaction Processing Research",
+    "doi": "10.1145/3722212.3727992"
+   }
+  ]
+ },
+ {
+  "year": 2024,
+  "place": "Santiago, Chile",
+  "talks": [
+   {
+    "speaker": "Ricardo Baeza-Yates",
+    "affiliation": "Northeastern University",
+    "title": "The Limitations of Data, Machine Learning and Us",
+    "doi": "10.1145/3626246.3656000"
+   },
+   {
+    "speaker": "Luna Dong",
+    "affiliation": "Meta Reality Labs",
+    "title": "The Journey to a Knowledgeable Assistant with Retrieval-Augmented Generation (RAG)",
+    "doi": "10.1145/3626246.3655999"
+   },
+   {
+    "speaker": "Peter Boncz",
+    "affiliation": "CWI and MotherDuck",
+    "title": "Making Data Management Better with Vectorized Query Processing",
+    "doi": "10.1145/3626246.3656001"
+   }
+  ]
+ },
+ {
+  "year": 2023,
+  "place": "Seattle, USA",
+  "talks": [
+   {
+    "speaker": "Don Chamberlin",
+    "affiliation": "IBM (retired)",
+    "title": "49 Years of Queries",
+    "video": "DL",
+    "doi": "10.1145/3555041.3589336"
+   },
+   {
+    "speaker": "Vanessa Murdock",
+    "affiliation": "Amazon",
+    "title": "Mixed Methods Machine Learning",
+    "video": "DL",
+    "doi": "10.1145/3555041.3589337"
+   },
+   {
+    "speaker": "Shazia Sadiq",
+    "affiliation": "University of Queensland",
+    "title": "DEI Perspectives in Information Technology Education",
+    "kind": "dei",
+    "video": "DL",
+    "doi": "10.1145/3555041.3591053"
+   }
+  ]
+ },
+ {
+  "year": 2022,
+  "place": "Philadelphia, USA",
+  "talks": [
+   {
+    "speaker": "Barbara Liskov",
+    "affiliation": "MIT",
+    "title": "Reflections on a Career in Computer Science",
+    "video": "https://www.youtube.com/watch?v=beCifEiDfiU&t=2029s",
+    "video_note": "session recording",
+    "doi": "10.1145/3514221.3523274"
+   },
+   {
+    "speaker": "Laks V. S. Lakshmanan",
+    "affiliation": "University of British Columbia",
+    "title": "On a Quest for Combating Filter Bubbles and Misinformation",
+    "video": "https://www.youtube.com/watch?v=b5rbCzwQ0eg&t=152s",
+    "video_note": "session recording",
+    "doi": "10.1145/3514221.3523275"
+   },
+   {
+    "speaker": "Chris Ré",
+    "affiliation": "Stanford University",
+    "title": "Is Data Management the Beating Heart of AI Systems?",
+    "video": "https://www.youtube.com/watch?v=k20oLegpDW8&t=5522s",
+    "video_note": "session recording",
+    "doi": "10.1145/3514221.3523276"
+   }
+  ]
+ },
+ {
+  "year": 2021,
+  "place": "Online (Xi’an, China)",
+  "talks": [
+   {
+    "speaker": "Kenneth A. Ross",
+    "affiliation": "Columbia University",
+    "title": "Utilizing (and Designing) Modern Hardware for Data-Intensive Computations: The Role of Abstraction",
+    "video": "https://www.youtube.com/watch?v=VsQxqZI87iY",
+    "doi": "10.1145/3448016.3460535"
+   },
+   {
+    "speaker": "Wang-Chiew Tan",
+    "affiliation": "Facebook AI",
+    "title": "Deep Data Integration",
+    "video": "https://www.youtube.com/watch?v=hvUOC9HO9R4",
+    "doi": "10.1145/3448016.3460534"
+   },
+   {
+    "speaker": "Jianzhong Li",
+    "affiliation": "Shenzhen Institute of Advanced Technology and Harbin Institute of Technology",
+    "title": "Complexity Theory and Efficient Algorithms for Big Data Computation with Limited Computing Resources",
+    "video": "https://www.youtube.com/watch?v=JK5DD307nr4"
+   }
+  ]
+ },
+ {
+  "year": 2020,
+  "place": "Online (Portland, USA)",
+  "talks": [
+   {
+    "speaker": "Ion Stoica",
+    "affiliation": "UC Berkeley",
+    "title": "Systems and ML: When the Sum is Greater than Its Parts",
+    "doi": "10.1145/3318464.3393817"
+   },
+   {
+    "speaker": "Natasha Noy",
+    "affiliation": "Google Research",
+    "title": "When the Web is your Data Lake: Creating a Search Engine for Datasets on the Web",
+    "doi": "10.1145/3318464.3393815"
+   },
+   {
+    "speaker": "Awez Syed",
+    "affiliation": "Databricks",
+    "title": "The Challenge of Building Effective Data Lakes",
+    "doi": "10.1145/3318464.3393816"
+   }
+  ]
+ },
+ {
+  "year": 2019,
+  "place": "Amsterdam, Netherlands",
+  "talks": [
+   {
+    "speaker": "Lise Getoor",
+    "affiliation": "UC Santa Cruz",
+    "title": "Responsible Data Science",
+    "video": "https://av.tib.eu/media/42856",
+    "doi": "10.1145/3299869.3314117"
+   },
+   {
+    "speaker": "C. Mohan",
+    "affiliation": "IBM Almaden Research Center",
+    "title": "State of Public and Private Blockchains: Myths and Reality",
+    "video": "https://av.tib.eu/media/42857",
+    "doi": "10.1145/3299869.3314116"
+   }
+  ]
+ },
+ {
+  "year": 2018,
+  "place": "Houston, USA",
+  "talks": [
+   {
+    "speaker": "Eric Brewer",
+    "affiliation": "Google and UC Berkeley",
+    "title": "Kubernetes and the New Cloud",
+    "doi": "10.1145/3183713.3183725"
+   },
+   {
+    "speaker": "Pedro Domingos",
+    "affiliation": "University of Washington",
+    "title": "Machine Learning for Data Management: Problems and Solutions",
+    "video": "https://www.youtube.com/watch?v=z0Jwbw1OFI4",
+    "doi": "10.1145/3183713.3199515"
+   }
+  ]
+ },
+ {
+  "year": 2017,
+  "place": "Chicago, USA",
+  "talks": [
+   {
+    "speaker": "Anastasia Ailamaki",
+    "affiliation": "EPFL",
+    "title": "The Next 700 Transaction Processing Engines",
+    "video": "https://www.youtube.com/watch?v=M2MEcvMHzkY&t=812s",
+    "video_note": "session recording",
+    "kind": "panel",
+    "session": "Grand Challenges: Transactions",
+    "doi": "10.1145/3035918.3056095"
+   },
+   {
+    "speaker": "Andy Pavlo",
+    "affiliation": "Carnegie Mellon University",
+    "title": "What Are We Doing With Our Lives? Nobody Cares About Our Research on Transactions",
+    "video": "https://www.youtube.com/watch?v=M2MEcvMHzkY&t=3280s",
+    "video_note": "session recording",
+    "kind": "panel",
+    "session": "Grand Challenges: Transactions",
+    "doi": "10.1145/3035918.3056096"
+   },
+   {
+    "speaker": "Surajit Chaudhuri, Bolin Ding, Srikanth Kandula",
+    "affiliation": "Microsoft Research",
+    "title": "Approximate Query Processing: No Silver Bullet",
+    "kind": "panel",
+    "session": "Grand Challenges: Approximate Query Processing",
+    "doi": "10.1145/3035918.3056097"
+   },
+   {
+    "speaker": "Barzan Mozafari",
+    "affiliation": "University of Michigan",
+    "title": "Approximate Query Engines: Commercial Challenges and Research Opportunities",
+    "kind": "panel",
+    "session": "Grand Challenges: Approximate Query Processing",
+    "doi": "10.1145/3035918.3056098"
+   },
+   {
+    "speaker": "Tim Kraska",
+    "affiliation": "Brown University",
+    "title": "Approximate Query Processing for Interactive Data Science",
+    "kind": "panel",
+    "session": "Grand Challenges: Approximate Query Processing",
+    "doi": "10.1145/3035918.3056099"
+   }
+  ],
+  "note": "The two Grand Challenges sessions were the keynotes of SIGMOD 2017. <a href=\"https://www.youtube.com/watch?v=M2MEcvMHzkY\">▶ Recording of the first session</a> (unlisted)."
+ },
+ {
+  "year": 2016,
+  "place": "San Francisco, USA",
+  "talks": [
+   {
+    "speaker": "Jeff Dean",
+    "affiliation": "Google",
+    "title": "Building Machine Learning Systems that Understand",
+    "doi": "10.1145/2882903.2932259"
+   }
+  ]
+ },
+ {
+  "year": 2015,
+  "place": "Melbourne, Australia",
+  "talks": [
+   {
+    "speaker": "Jignesh M. Patel",
+    "affiliation": "University of Wisconsin–Madison",
+    "title": "From Data to Insights @ Bare Metal Speed",
+    "video": "DL",
+    "doi": "10.1145/2723372.2723374"
+   },
+   {
+    "speaker": "Laura M. Haas",
+    "affiliation": "IBM Research",
+    "title": "The Power Behind the Throne: Information Integration in the Age of Data-Driven Discovery",
+    "video": "DL",
+    "doi": "10.1145/2723372.2723373"
+   }
+  ]
+ },
+ {
+  "year": 2014,
+  "place": "Snowbird, USA",
+  "talks": [
+   {
+    "speaker": "Eric Sedlar",
+    "affiliation": "Oracle Labs",
+    "title": "How I Learned to Stop Worrying and Love Compilers",
+    "video": "DL",
+    "doi": "10.1145/2588555.2602133"
+   },
+   {
+    "speaker": "Maurice Herlihy",
+    "affiliation": "Brown University",
+    "title": "Fun with Hardware Transactional Memory",
+    "video": "DL",
+    "doi": "10.1145/2588555.2602132"
+   }
+  ]
+ },
+ {
+  "year": 2013,
+  "place": "New York, USA",
+  "talks": [
+   {
+    "speaker": "Alex Nazaruk and Michael Rauchman",
+    "affiliation": "Middle Lake Partners",
+    "title": "Big Data in Capital Markets",
+    "doi": "10.1145/2463676.2486082"
+   },
+   {
+    "speaker": "Paul Yaron",
+    "affiliation": "J.P. Morgan Chase",
+    "title": "Managing Database Technology at Enterprise Scale",
+    "doi": "10.1145/2463676.2486083"
+   }
+  ]
+ },
+ {
+  "year": 2012,
+  "place": "Scottsdale, USA",
+  "talks": [
+   {
+    "speaker": "Pat Hanrahan",
+    "affiliation": "Stanford University and Tableau",
+    "title": "Analytic Database Technologies for a New Kind of User: The Data Enthusiast",
+    "video": "DL",
+    "doi": "10.1145/2213836.2213902"
+   },
+   {
+    "speaker": "Amin Vahdat",
+    "affiliation": "UC San Diego and Google",
+    "title": "Symbiosis in Scale Out Networking and Data Management",
+    "video": "DL",
+    "doi": "10.1145/2213836.2213903"
+   }
+  ]
+ },
+ {
+  "year": 2011,
+  "place": "Athens, Greece",
+  "talks": [
+   {
+    "speaker": "James Hamilton",
+    "affiliation": "Amazon Web Services",
+    "title": "Internet Scale Storage",
+    "video": "DL",
+    "doi": "10.1145/1989323.1989434"
+   },
+   {
+    "speaker": "Anastasia Ailamaki",
+    "affiliation": "EPFL",
+    "title": "Managing Scientific Data: Lessons, Challenges, and Opportunities",
+    "video": "DL",
+    "doi": "10.1145/1989323.1989433"
+   },
+   {
+    "speaker": "Ashish Goel",
+    "affiliation": "Stanford University and Twitter",
+    "title": "Data Management for Feeds",
+    "kind": "industry"
+   },
+   {
+    "speaker": "Don Campbell",
+    "affiliation": "IBM",
+    "title": "Technology and Trends for Smarter Business Analytics",
+    "kind": "industry"
+   }
+  ]
+ },
+ {
+  "year": 2010,
+  "place": "Indianapolis, USA",
+  "talks": [
+   {
+    "speaker": "Jon Kleinberg",
+    "affiliation": "Cornell University",
+    "title": "The Flow of On-line Information in Global Networks",
+    "video": "DL",
+    "doi": "10.1145/1807167.1807169"
+   },
+   {
+    "speaker": "Luiz André Barroso",
+    "affiliation": "Google",
+    "title": "Warehouse-scale Computing",
+    "video": "DL",
+    "doi": "10.1145/1807167.1837133"
+   }
+  ]
+ },
+ {
+  "year": 2009,
+  "place": "Providence, USA",
+  "talks": [
+   {
+    "speaker": "Hasso Plattner",
+    "affiliation": "SAP and Hasso Plattner Institute",
+    "title": "Enterprise Applications: OLTP and OLAP Share One Database Architecture",
+    "doi": "10.1145/1559845.1559846"
+   },
+   {
+    "speaker": "Fernanda B. Viégas and Martin Wattenberg",
+    "affiliation": "IBM Research",
+    "title": "Transforming Data Access Through Public Visualization",
+    "doi": "10.1145/1559845.1559847"
+   }
+  ]
+ },
+ {
+  "year": 2008,
+  "place": "Vancouver, Canada",
+  "talks": [
+   {
+    "speaker": "Ben Shneiderman",
+    "affiliation": "University of Maryland",
+    "title": "Extreme Visualization: Squeezing a Billion Records into a Million Pixels",
+    "video": "DL",
+    "doi": "10.1145/1376616.1376618"
+   },
+   {
+    "speaker": "Sridhar Ramaswamy",
+    "affiliation": "Google",
+    "title": "Extreme Data Mining",
+    "doi": "10.1145/1376616.1376617"
+   },
+   {
+    "speaker": "William O’Connell",
+    "affiliation": "IBM",
+    "title": "Extreme Streaming: Business Optimization Driving Algorithmic Challenges",
+    "video": "DL",
+    "doi": "10.1145/1376616.1376619"
+   }
+  ]
+ },
+ {
+  "year": 2007,
+  "place": "Beijing, China",
+  "talks": [
+   {
+    "speaker": "Philip A. Bernstein",
+    "affiliation": "Microsoft Research",
+    "title": "Model Management 2.0: Manipulating Richer Mappings",
+    "doi": "10.1145/1247480.1247482"
+   },
+   {
+    "speaker": "H. V. Jagadish",
+    "affiliation": "University of Michigan",
+    "title": "Making Database Systems Usable",
+    "video": "DL",
+    "doi": "10.1145/1247480.1247483"
+   },
+   {
+    "speaker": "Gerhard Weikum",
+    "affiliation": "Max Planck Institute for Informatics",
+    "title": "DB & IR: Both Sides Now",
+    "video": "DL",
+    "doi": "10.1145/1247480.1247484"
+   }
+  ]
+ },
+ {
+  "year": 2006,
+  "place": "Chicago, USA",
+  "talks": [
+   {
+    "speaker": "David Patterson",
+    "affiliation": "UC Berkeley",
+    "title": "The RADical Approach to Next-Generation Information Services"
+   },
+   {
+    "speaker": "David Haussler",
+    "affiliation": "HHMI and UC Santa Cruz",
+    "title": "Reconstructing 100 Million Years of Our Genome’s Evolutionary History"
+   }
+  ]
+ },
+ {
+  "year": 2005,
+  "place": "Baltimore, USA",
+  "talks": [
+   {
+    "speaker": "Gordon Bell",
+    "affiliation": "Microsoft Research",
+    "title": "MyLifeBits: A Memex-Inspired Personal Store; Another TP Database"
+   },
+   {
+    "speaker": "Tom Mitchell",
+    "affiliation": "Carnegie Mellon University",
+    "title": "Computer Workstations as Intelligent Agents"
+   }
+  ]
+ },
+ {
+  "year": 2004,
+  "place": "Paris, France",
+  "talks": [
+   {
+    "speaker": "Jim Gray",
+    "affiliation": "Microsoft Research",
+    "title": "A Baker’s Dozen Revolutions in Database System Architecture",
+    "doi": "10.1145/1007568.1007570"
+   },
+   {
+    "speaker": "Ueli M. Maurer",
+    "affiliation": "ETH Zurich",
+    "title": "The Role of Cryptography in Database Security",
+    "doi": "10.1145/1007568.1007571"
+   }
+  ]
+ },
+ {
+  "year": 2003,
+  "place": "San Diego, USA",
+  "talks": [
+   {
+    "speaker": "Jeffrey D. Ullman",
+    "affiliation": "Stanford University",
+    "title": "The Database Course Qua Poster Child for More Efficient Education",
+    "doi": "10.1145/872757.872759"
+   }
+  ]
+ },
+ {
+  "year": 2002,
+  "place": "Madison, USA",
+  "talks": [
+   {
+    "speaker": "Charles H. Bell",
+    "affiliation": "Amazon",
+    "title": "Customer Experience in a Merchandising Platform"
+   }
+  ]
+ },
+ {
+  "year": 2000,
+  "place": "Dallas, USA",
+  "talks": [
+   {
+    "speaker": "Don Haderle",
+    "affiliation": "IBM",
+    "title": "Challenges for Database Management in 2000"
+   }
+  ]
+ },
+ {
+  "year": 1998,
+  "place": "Seattle, USA",
+  "talks": [
+   {
+    "speaker": "Bill Gates",
+    "affiliation": "Microsoft",
+    "title": "Investing in Research",
+    "slides": "https://archive.sigmod.org/publications/discs/1999.2/disc/slides/slides_gates.htm"
+   },
+   {
+    "speaker": "David A. Patterson",
+    "affiliation": "UC Berkeley",
+    "title": "Hardware Technology Trends and Database Opportunities",
+    "slides": "https://archive.sigmod.org/publications/discs/1999.2/disc/slides/slides_patterson.htm"
+   }
+  ]
+ },
+ {
+  "year": 1995,
+  "place": "San Jose, USA",
+  "talks": [
+   {
+    "speaker": "Larry Ellison",
+    "affiliation": "Oracle",
+    "title": "Keynote Address",
+    "kind": "industrial",
+    "doi": "10.1145/223784.277954"
+   },
+   {
+    "speaker": "Robert S. Epstein",
+    "affiliation": "Sybase",
+    "title": "Keynote Address",
+    "kind": "industrial",
+    "doi": "10.1145/223784.277955"
+   },
+   {
+    "speaker": "Janet Perna",
+    "affiliation": "IBM",
+    "title": "Leveraging the Information Asset",
+    "kind": "industrial",
+    "doi": "10.1145/223784.223872"
+   }
+  ]
+ },
+ {
+  "year": 1994,
+  "place": "Minneapolis, USA",
+  "talks": [
+   {
+    "speaker": "Andrew Laursen",
+    "affiliation": "Oracle",
+    "title": "Oracle Media Server: Providing Consumer Based Interactive Access to Multimedia Data",
+    "kind": "industrial",
+    "doi": "10.1145/191839.191933"
+   },
+   {
+    "speaker": "David Vaskevitch",
+    "affiliation": "Microsoft",
+    "title": "Database in Crisis and Transition: A Technical Agenda for the Year 2001",
+    "kind": "industrial",
+    "doi": "10.1145/191839.191942"
+   },
+   {
+    "speaker": "Wesley P. Melling",
+    "affiliation": "Gartner Group",
+    "title": "Enterprise Information Architectures: They’re Finally Changing",
+    "kind": "industrial",
+    "doi": "10.1145/191839.191948"
+   }
+  ]
+ },
+ {
+  "year": 1992,
+  "place": "San Diego, USA",
+  "talks": [
+   {
+    "speaker": "Jeff Dozier",
+    "affiliation": "UC Santa Barbara",
+    "title": "Access to Data in NASA’s Earth Observing System",
+    "doi": "10.1145/130283.277952"
+   }
+  ]
+ },
+ {
+  "year": 1991,
+  "place": "Denver, USA",
+  "talks": [
+   {
+    "speaker": "Douglas B. Lenat",
+    "affiliation": "MCC",
+    "title": "Computers versus Common Sense",
+    "doi": "10.1145/115790.277951"
+   }
+  ]
+ },
+ {
+  "year": 1989,
+  "place": "Portland, USA",
+  "talks": [
+   {
+    "speaker": "Esther Dyson",
+    "affiliation": "",
+    "title": "On Beyond Data"
+   }
+  ]
+ },
+ {
+  "year": 1988,
+  "place": "Chicago, USA",
+  "talks": [
+   {
+    "speaker": "Adele Goldberg",
+    "affiliation": "",
+    "title": "Data with a Point of View"
+   }
+  ]
+ },
+ {
+  "year": 1987,
+  "place": "San Francisco, USA",
+  "talks": [
+   {
+    "speaker": "Raymond K. Neff",
+    "affiliation": "UC Berkeley",
+    "title": "Data Bases, Compound Objects, and Networked Workstations: Beyond Distributed Computing",
+    "kind": "invited",
+    "doi": "10.1145/38713.38767"
+   },
+   {
+    "speaker": "Kurt Ingenthron",
+    "affiliation": "CAD consultant",
+    "title": "Thoughts on Database Research: A User Perspective",
+    "kind": "invited",
+    "doi": "10.1145/38713.38716"
+   }
+  ]
+ },
+ {
+  "year": 1983,
+  "place": "San Jose, USA",
+  "talks": [
+   {
+    "speaker": "C. J. Date",
+    "affiliation": "",
+    "title": "Database Usability",
+    "kind": "invited",
+    "doi": "10.1145/582192.582194"
+   },
+   {
+    "speaker": "Philip A. Bernstein",
+    "affiliation": "Harvard University",
+    "title": "Database Theory: Where Has It Been? Where Is It Going?",
+    "kind": "invited",
+    "doi": "10.1145/582192.582195"
+   },
+   {
+    "speaker": "Jim Gray",
+    "affiliation": "Tandem Computers",
+    "title": "Practical Problems in Data Management",
+    "kind": "invited",
+    "doi": "10.1145/582192.582196"
+   },
+   {
+    "speaker": "Erich J. Neuhold",
+    "affiliation": "University of São Paulo (visiting)",
+    "title": "Views on Data Management",
+    "kind": "invited",
+    "doi": "10.1145/582192.582197"
+   }
+  ]
+ }
+]

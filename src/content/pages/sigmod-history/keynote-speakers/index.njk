@@ -1,0 +1,32 @@
+---
+edited: true
+title: "SIGMOD Keynote Speakers"
+permalink: "/sigmod-history/keynote-speakers/"
+section: "sigmod"
+area: "about"
+updated: "2026-12-16"
+editPath: "src/_data/sigmodKeynotes.json"
+---
+
+{#- Rows come from src/_data/sigmodKeynotes.json, newest year first.
+    Talk fields: speaker, affiliation, title, doi, video ("DL" = ACM DL supplementary video of the doi), video_note,
+    kind (keynote by default; dei, industry, industrial, invited; panel talks carry a session title). -#}
+{%- set kindLabel = { "dei": "DEI keynote", "industry": "Industry keynote", "industrial": "Invited industrial talk", "invited": "Invited speaker" } -%}
+<p class="lead">The keynote talks of the ACM SIGMOD Conference, from the first invited speakers in 1983 to today. Titles link to the paper or abstract in the ACM Digital Library; <span class="kn-vid-key">▶ video</span> marks talks with a recording online.</p>
+
+<p>Before 1999 the proceedings use different labels: “Invited Speakers” (1983, 1987), “Keynote Address” (1988–1992, 1995) and “Invited Industrial Talks” (1994, 1995); we show them as they appear. We have not found keynotes for 1996, 1997, 1999 and 2001. If you know about them, or about a recording we are missing, please <a href="{{ site.editBase }}src/_data/sigmodKeynotes.json">suggest an edit</a>. See also the <a href="/pods-home/pods-keynote-speakers/">PODS keynote speakers</a>.</p>
+
+<ul class="kn-list kn-sigmod">
+{%- for y in sigmodKeynotes %}
+<li id="y{{ y.year }}"><span class="kn-yr">{{ y.year }}<small>{{ y.place }}</small></span><div>
+{%- for t in y.talks %}
+{%- if t.session and (loop.first or y.talks[loop.index0 - 1].session != t.session) %}<span class="kn-session">{{ t.session }}</span>{% endif %}
+<div class="kn-item"><span class="kn-who">{{ t.speaker }}{% if t.affiliation %} <span class="kn-aff">{{ t.affiliation }}</span>{% endif %}{% if kindLabel[t.kind] %} <em class="kn-kind">{{ kindLabel[t.kind] }}</em>{% endif %}</span>
+<span class="kn-title">{% if t.doi %}<a href="https://dl.acm.org/doi/{{ t.doi }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}
+{%- if t.video %} <a class="kn-vid" href="{% if t.video == 'DL' %}https://dl.acm.org/doi/{{ t.doi }}#supplementary-materials{% else %}{{ t.video }}{% endif %}">▶ video{% if t.video_note %} ({{ t.video_note }}){% elif t.video == 'DL' %} (ACM DL){% endif %}</a>{% endif %}
+{%- if t.slides %} <a class="kn-vid" href="{{ t.slides }}">slides</a>{% endif %}</span></div>
+{%- endfor %}
+{%- if y.note %}<p class="kn-note">{{ y.note | safe }}</p>{% endif %}
+</div></li>
+{%- endfor %}
+</ul>
