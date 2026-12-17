@@ -7,19 +7,22 @@
     "speaker": "Prabhakar Raghavan",
     "affiliation": "Google",
     "title": "Can AI assist in Mathematics and Computer Science research?",
-    "video": "https://www.youtube.com/watch?v=49shgbFP4-g"
+    "video": "https://www.youtube.com/watch?v=49shgbFP4-g",
+    "doi": "10.1145/3788853.3801143"
    },
    {
     "speaker": "Tova Milo",
     "affiliation": "Tel Aviv University",
     "title": "Teaching a New Dog Old Tricks: Reusing Data Management Principles in the Age of LLMs",
-    "video": "https://www.youtube.com/watch?v=Q-iA8W0-fzw"
+    "video": "https://www.youtube.com/watch?v=Q-iA8W0-fzw",
+    "doi": "10.1145/3788853.3801142"
    },
    {
     "speaker": "Gustavo Alonso",
     "affiliation": "ETH Zurich",
     "title": "A New Golden Era for Data Management",
-    "video": "https://www.youtube.com/watch?v=HDjZcIpqeKI"
+    "video": "https://www.youtube.com/watch?v=HDjZcIpqeKI",
+    "doi": "10.1145/3788853.3801141"
    }
   ]
  },
