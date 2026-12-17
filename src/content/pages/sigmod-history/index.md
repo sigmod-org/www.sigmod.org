@@ -48,8 +48,10 @@ The early FDT newsletters are in dblp. If anyone has a copy of volume 2 (1970), 
 <div class="cards">
 <a class="card" href="https://archive.sigmod.org/publications/interview/"><strong>Distinguished Profiles ↗</strong><span>Video interviews with leading database researchers, by Marianne Winslett and H. V. Jagadish.</span></a>
 <a class="card" href="/sigmod-history/officers/"><strong>SIGMOD Executive Committee</strong><span>Every chair, officer and committee member since 1975.</span></a>
-<a class="card" href="/sigmod-history/program-chair/"><strong>SIGMOD program chairs</strong><span>Program committee chairs of every SIGMOD Conference.</span></a>
-<a class="card card-pods" href="/pods-home/pods-organization/"><strong>PODS program chairs</strong><span>Program chairs and organization of every PODS.</span></a>
+<a class="card" href="/sigmod-history/program-chair/"><strong>SIGMOD Program Chairs</strong><span>Program committee chairs of every SIGMOD Conference.</span></a>
+<a class="card card-pods" href="/pods-home/pods-organization/"><strong>PODS Program Chairs</strong><span>Program chairs and organization of every PODS.</span></a>
+<a class="card" href="/sigmod-history/keynote-speakers/"><strong>SIGMOD Keynote Speakers</strong><span>Keynote talks of the SIGMOD Conference since 1983, with recordings.</span></a>
+<a class="card card-pods" href="/pods-home/pods-keynote-speakers/"><strong>PODS Keynote Speakers</strong><span>The PODS keynote speaker of every year since 1992.</span></a>
 <a class="card" href="/conferences/"><strong>Past conferences</strong><span>All SIGMOD/PODS conferences since 1975, with their websites.</span></a>
 <a class="card" href="/archive/"><strong>Archive</strong><span>DiSC, the Anthology, the Digital Review and other past publications.</span></a>
 <a class="card" href="/sigmod-history/sigmod-logo-history/"><strong>Logo history</strong><span>How the SIGMOD logo has changed over the years.</span></a>
